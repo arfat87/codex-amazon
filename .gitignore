@@ -1,0 +1,25 @@
+
+# InsForge & AI agent skills
+.insforge
+.agent
+.agents
+.augment
+.claude
+.cline
+.github/copilot*
+.kilocode
+.qoder
+.qwen
+.roo
+.trae
+.windsurf
+
+# Node / build output / local secrets
+node_modules
+client/node_modules
+server/node_modules
+client/dist
+server/logs
+.env
+.env.local
+npm-debug.log*

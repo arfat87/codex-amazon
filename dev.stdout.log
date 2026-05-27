@@ -1,0 +1,94 @@
+
+> amazon-clone-monorepo@1.0.0 dev
+> concurrently "npm run dev --prefix server" "npm start --prefix client"
+
+[0] 
+[0] > amazon-clone-server@1.0.0 dev
+[0] > nodemon server.js
+[0] 
+[1] 
+[1] > amazon-clone-client@1.0.0 start
+[1] > vite --host 0.0.0.0 --port 3000
+[1] 
+[0] [33m[nodemon] 3.1.14[39m
+[0] [33m[nodemon] to restart at any time, enter `rs`[39m
+[0] [33m[nodemon] watching path(s): *.*[39m
+[0] [33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[0] [32m[nodemon] starting `node server.js`[39m
+[1] Re-optimizing dependencies because vite config has changed
+[1] 
+[1]   [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m1136[22m[2m[0m ms[22m
+[1] 
+[1]   [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m3000[22m/[39m
+[1]   [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.137.1:[1m3000[22m/[39m
+[1]   [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.1.103:[1m3000[22m/[39m
+[0] Failed to start server MongooseServerSelectionError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+[0]     at _handleConnectionErrors (C:\MY_ALL_ITEM\ALL_PROJECT\biuld with Ai\codex amazon\server\node_modules\mongoose\lib\connection.js:1169:11)
+[0]     at NativeConnection.openUri (C:\MY_ALL_ITEM\ALL_PROJECT\biuld with Ai\codex amazon\server\node_modules\mongoose\lib\connection.js:1100:11)
+[0]     at async connectDB (file:///C:/MY_ALL_ITEM/ALL_PROJECT/biuld%20with%20Ai/codex%20amazon/server/src/config/db.js:6:22) {
+[0]   errorLabelSet: Set(0) {},
+[0]   reason: TopologyDescription {
+[0]     type: 'Unknown',
+[0]     servers: Map(1) { 'localhost:27017' => [ServerDescription] },
+[0]     stale: false,
+[0]     compatible: true,
+[0]     heartbeatFrequencyMS: 10000,
+[0]     localThresholdMS: 15,
+[0]     setName: null,
+[0]     maxElectionId: null,
+[0]     maxSetVersion: null,
+[0]     commonWireVersion: 0,
+[0]     logicalSessionTimeoutMinutes: null
+[0]   },
+[0]   code: undefined,
+[0]   cause: TopologyDescription {
+[0]     type: 'Unknown',
+[0]     servers: Map(1) { 'localhost:27017' => [ServerDescription] },
+[0]     stale: false,
+[0]     compatible: true,
+[0]     heartbeatFrequencyMS: 10000,
+[0]     localThresholdMS: 15,
+[0]     setName: null,
+[0]     maxElectionId: null,
+[0]     maxSetVersion: null,
+[0]     commonWireVersion: 0,
+[0]     logicalSessionTimeoutMinutes: null
+[0]   }
+[0] }
+[0] [31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node server.js`[39m
+[0] Failed to start server MongooseServerSelectionError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+[0]     at _handleConnectionErrors (C:\MY_ALL_ITEM\ALL_PROJECT\biuld with Ai\codex amazon\server\node_modules\mongoose\lib\connection.js:1169:11)
+[0]     at NativeConnection.openUri (C:\MY_ALL_ITEM\ALL_PROJECT\biuld with Ai\codex amazon\server\node_modules\mongoose\lib\connection.js:1100:11)
+[0]     at async connectDB (file:///C:/MY_ALL_ITEM/ALL_PROJECT/biuld%20with%20Ai/codex%20amazon/server/src/config/db.js:6:22) {
+[0]   errorLabelSet: Set(0) {},
+[0]   reason: TopologyDescription {
+[0]     type: 'Unknown',
+[0]     servers: Map(1) { 'localhost:27017' => [ServerDescription] },
+[0]     stale: false,
+[0]     compatible: true,
+[0]     heartbeatFrequencyMS: 10000,
+[0]     localThresholdMS: 15,
+[0]     setName: null,
+[0]     maxElectionId: null,
+[0]     maxSetVersion: null,
+[0]     commonWireVersion: 0,
+[0]     logicalSessionTimeoutMinutes: null
+[0]   },
+[0]   code: undefined,
+[0]   cause: TopologyDescription {
+[0]     type: 'Unknown',
+[0]     servers: Map(1) { 'localhost:27017' => [ServerDescription] },
+[0]     stale: false,
+[0]     compatible: true,
+[0]     heartbeatFrequencyMS: 10000,
+[0]     localThresholdMS: 15,
+[0]     setName: null,
+[0]     maxElectionId: null,
+[0]     maxSetVersion: null,
+[0]     commonWireVersion: 0,
+[0]     logicalSessionTimeoutMinutes: null
+[0]   }
+[0] }
+[0] [31m[nodemon] app crashed - waiting for file changes before starting...[39m
